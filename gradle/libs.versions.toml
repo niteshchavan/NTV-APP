@@ -1,0 +1,51 @@
+[versions]
+agp = "8.7.3"
+aria2c = "0.15.0"
+aria2cVersion = "0.16.0"
+ffmpeg = "0.16.0"
+ffmpegVersion = "0.17.4"
+githubAria2c = "0.17.4"
+glide = "4.16.0"
+junit = "4.13.2"
+junitVersion = "1.2.1"
+espressoCore = "3.6.1"
+appcompat = "1.7.0"
+library = "0.16.0"
+libraryVersion = "0.17.4"
+material = "1.12.0"
+activity = "1.10.1"
+constraintlayout = "2.2.1"
+media3Exoplayer = "1.7.1"
+rxandroid = "2.1.1"
+volley = "1.2.1"
+
+[libraries]
+aria2c = { module = "com.github.yausername.youtubedl-android:aria2c", version.ref = "aria2c" }
+aria2c-v0171 = { module = "io.github.junkfood02.youtubedl-android:aria2c", version.ref = "githubAria2c" }
+ffmpeg = { module = "com.github.yausername.youtubedl-android:ffmpeg", version.ref = "aria2c" }
+ffmpeg-v0171 = { module = "io.github.junkfood02.youtubedl-android:ffmpeg", version.ref = "ffmpegVersion" }
+glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+library = { module = "com.github.yausername.youtubedl-android:library", version.ref = "aria2c" }
+library-v0171 = { module = "io.github.junkfood02.youtubedl-android:library", version.ref = "libraryVersion" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+activity = { group = "androidx.activity", name = "activity", version = "1.9.3" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+media3-common = { module = "androidx.media3:media3-common", version = "1.4.1" }
+media3-datasource-okhttp = { module = "androidx.media3:media3-datasource-okhttp", version = "1.4.1" }
+media3-exoplayer = { module = "androidx.media3:media3-exoplayer", version = "1.4.1" }
+media3-exoplayer-dash = { module = "androidx.media3:media3-exoplayer-dash", version = "1.4.1" }
+media3-exoplayer-hls = { module = "androidx.media3:media3-exoplayer-hls", version = "1.4.1" }
+media3-ui = { module = "androidx.media3:media3-ui", version = "1.4.1" }
+rxandroid = { module = "io.reactivex.rxjava2:rxandroid", version.ref = "rxandroid" }
+volley = { module = "com.android.volley:volley", version.ref = "volley" }
+youtubedl-android-aria2c = { module = "io.github.junkfood02.youtubedl-android:aria2c", version.ref = "aria2cVersion" }
+youtubedl-android-ffmpeg = { module = "io.github.junkfood02.youtubedl-android:ffmpeg", version.ref = "ffmpeg" }
+youtubedl-android-library = { module = "io.github.junkfood02.youtubedl-android:library", version.ref = "library" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+

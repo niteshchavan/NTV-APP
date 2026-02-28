@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#9D9292">
+
+    <!-- Live TV Button with Text -->
+    <LinearLayout
+        android:id="@+id/live_tv_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="192dp"
+        android:layout_marginEnd="68dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <ImageButton
+            android:id="@+id/live_tv"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:contentDescription="@string/tv_app"
+            app:srcCompat="@drawable/live_tv_24" />
+
+        <TextView
+            android:id="@+id/live_tv_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/tv_app"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <!-- YouTube DL Button with Text -->
+    <LinearLayout
+        android:id="@+id/youtube_dl_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toStartOf="@id/live_tv_container"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="192dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <ImageButton
+            android:id="@+id/youtube_dl"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:contentDescription="@string/youtube_dl"
+            app:srcCompat="@drawable/yt_video_24" />
+
+        <TextView
+            android:id="@+id/youtube_dl_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/youtube_dl"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <!-- YouTube Download Button with Text -->
+    <LinearLayout
+        android:id="@+id/yt_download_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/live_tv_container"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="68dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <ImageButton
+            android:id="@+id/yt_download"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:contentDescription="@string/yt_download"
+            app:srcCompat="@drawable/ytdownload_24" />
+
+        <TextView
+            android:id="@+id/yt_download_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/yt_download"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Music Player Button with Text -->
+    <LinearLayout
+        android:id="@+id/music_player_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/youtube_dl_container"
+        android:layout_toStartOf="@id/yt_download_container"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <ImageButton
+            android:id="@+id/music_player"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:contentDescription="@string/music_player"
+            app:srcCompat="@drawable/music_24" />
+
+        <TextView
+            android:id="@+id/music_player_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/music_player"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:gravity="center" />
+    </LinearLayout>
+
+
+</RelativeLayout>
